@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <meta name="description"
+        content="Fallow Haze electronic press kit: our latest single, broadcast details, music video, biography, press photos and contact information.">
+    <meta name="theme-color" content="#111111">
+    <title>Fallow Haze — Electronic Press Kit</title>
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+    <style>
+        :root {
+            color-scheme: dark;
+            --background: #111111;
+            --surface: #1b1714;
+            --surface-raised: #28211c;
+            --text: #f8e3c1;
+            --muted: #d4c3a7;
+            --accent: #954308;
+            --accent-hover: #f0a35a;
+            --border: #5b321e;
+            --content-width: 1080px;
+        }
+
+        @font-face {
+            font-family: "Impact Label Reversed";
+            src: url("../fonts/IMPACT_LABEL_REVERSED.TTF") format("truetype");
+            font-display: swap;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            min-width: 320px;
+            margin: 0;
+            background: var(--background);
+            color: var(--text);
+            font-family: "Space Mono", "Courier New", monospace;
+            font-size: 1rem;
+            line-height: 1.65;
+        }
+
+        a {
+            color: var(--accent-hover);
+            text-underline-offset: 0.2em;
+        }
+
+        a:hover {
+            color: #ffd08a;
+        }
+
+        a:focus-visible,
+        button:focus-visible,
+        audio:focus-visible,
+        iframe:focus-visible {
+            outline: 3px solid #ffd08a;
+            outline-offset: 4px;
+        }
+
+        .page-shell {
+            width: min(100% - 2rem, var(--content-width));
+            margin-inline: auto;
+        }
+
+        .site-header {
+            padding: 3.5rem 0 2.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .eyebrow {
+            margin: 0 0 0.5rem;
+            color: var(--accent-hover);
+            font-size: 0.875rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        h1,
+        h2,
+        h3,
+        p {
+            margin-top: 0;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: "Impact Label Reversed", Impact, sans-serif;
+            font-weight: 400;
+        }
+
+        h1 {
+            max-width: 800px;
+            margin-bottom: 0.35rem;
+            font-size: clamp(2.1rem, 7vw, 4.25rem);
+            line-height: 1.08;
+            letter-spacing: -0.045em;
+        }
+
+        .subtitle {
+            margin-bottom: 1.75rem;
+            color: var(--muted);
+            font-size: clamp(1rem, 2.5vw, 1.25rem);
+        }
+
+        .intro-copy {
+            max-width: 760px;
+            margin: 0;
+            padding: 1.25rem 1.4rem;
+            border-left: 4px solid var(--accent);
+            background: var(--surface);
+            font-size: 1rem;
+        }
+
+        main {
+            padding-block: 0.5rem 3rem;
+        }
+
+        .content-section {
+            padding-block: 2.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .content-section h2 {
+            margin-bottom: 1.25rem;
+            font-size: clamp(1.5rem, 4vw, 2.15rem);
+            line-height: 1.2;
+        }
+
+        .content-section h3 {
+            margin-bottom: 0.6rem;
+            font-size: 1.15rem;
+        }
+
+        .section-kicker {
+            display: block;
+            margin-bottom: 0.4rem;
+            color: var(--accent-hover);
+            font-size: 0.875rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .track-title {
+            margin-bottom: 1.25rem;
+        }
+
+        .audio-player {
+            display: block;
+            width: 100%;
+            margin-bottom: 1rem;
+        }
+
+        .button,
+        button.button {
+            display: inline-flex;
+            min-height: 48px;
+            align-items: center;
+            justify-content: center;
+            padding: 0.7rem 1rem;
+            border: 2px solid var(--accent);
+            border-radius: 3px;
+            background: var(--accent);
+            color: var(--text);
+            font: inherit;
+            font-weight: 700;
+            line-height: 1.3;
+            text-align: center;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background-color 140ms ease, border-color 140ms ease;
+        }
+
+        .button:hover,
+        button.button:hover {
+            border-color: var(--accent-hover);
+            background: var(--accent-hover);
+            color: #17110a;
+        }
+
+        .button-secondary {
+            border-color: var(--border);
+            background: var(--surface-raised);
+            color: var(--text);
+        }
+
+        .button-secondary:hover {
+            border-color: var(--accent-hover);
+            background: #2b241b;
+            color: var(--text);
+        }
+
+        .metadata-heading {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            margin: 2rem 0 0.75rem;
+        }
+
+        .metadata-heading h3 {
+            margin: 0;
+        }
+
+        .metadata-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            margin: 0;
+            border-top: 1px solid var(--border);
+            border-left: 1px solid var(--border);
+        }
+
+        .metadata-item {
+            min-width: 0;
+            padding: 0.85rem 1rem;
+            border-right: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            background: var(--surface);
+        }
+
+        .metadata-item dt {
+            margin-bottom: 0.15rem;
+            color: var(--muted);
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .metadata-item dd {
+            margin: 0;
+            overflow-wrap: anywhere;
+        }
+
+        .copy-status {
+            min-height: 1.65em;
+            margin: 0.5rem 0 0;
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+
+        .video-frame {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+            background: #000;
+        }
+
+        .video-frame iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .video-frame iframe[hidden],
+        .video-fallback[hidden] {
+            display: none;
+        }
+
+        .video-fallback {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            padding: 1.5rem;
+            background: radial-gradient(circle at 65% 50%, #311534 0, #111111 68%);
+            color: var(--text);
+            font-weight: 700;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        .video-fallback:hover {
+            color: #ffd08a;
+        }
+
+        .play-icon {
+            display: grid;
+            width: 64px;
+            aspect-ratio: 1;
+            place-items: center;
+            border-radius: 50%;
+            background: #ff0033;
+            color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 1.75rem;
+        }
+
+        .bio-copy {
+            max-width: 800px;
+        }
+
+        .bio-copy p:last-child {
+            margin-bottom: 0;
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .photo-card {
+            margin: 0;
+            padding: 0.75rem;
+            border: 1px solid var(--border);
+            background: var(--surface);
+        }
+
+        .photo-card img {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 16 / 10;
+            object-fit: cover;
+            background: var(--surface-raised);
+        }
+
+        .photo-card-square img {
+            aspect-ratio: 1;
+        }
+
+        .photo-card figcaption {
+            padding-top: 0.85rem;
+        }
+
+        .photo-card .button {
+            width: 100%;
+            margin-top: 0.35rem;
+        }
+
+        .photo-note {
+            margin: 1rem 0 0;
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+
+        .link-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+
+        .contact-copy {
+            margin: 1.75rem 0 0;
+        }
+
+        .site-footer {
+            padding-block: 1.5rem 2.5rem;
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+
+        .site-footer p {
+            margin: 0;
+        }
+
+        @media (min-width: 620px) {
+            .page-shell {
+                width: min(100% - 3rem, var(--content-width));
+            }
+
+            .site-header {
+                padding-top: 5rem;
+            }
+
+            .metadata-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .photo-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                align-items: start;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="page-shell">
+            <p class="eyebrow">Fallow Haze · Press Kit</p>
+            <h1>Fallow Haze — Electronic Press Kit</h1>
+            <p class="subtitle">British Indie Pop-Rock Duo | Essex, UK</p>
+            <p class="intro-copy">We are a British indie pop-rock duo from Essex, blending gritty guitars, catchy
+                melodies, and 100% human-made home-studio recordings.</p>
+        </div>
+    </header>
+
+    <main class="page-shell">
+        <section class="content-section" aria-labelledby="single-heading">
+            <span class="section-kicker">Featured Single</span>
+            <h2 class="track-title" id="single-heading">Here's To Never Looking Back</h2>
+            <audio class="audio-player" controls preload="metadata"
+                src="assets/heres-to-never-looking-back.mp3">
+                Your browser does not support the audio player. You can
+                <a href="assets/heres-to-never-looking-back.mp3"
+                    download="Fallow-Haze-Heres-To-Never-Looking-Back.mp3">download the broadcast MP3</a>.
+            </audio>
+            <a class="button" href="assets/heres-to-never-looking-back.mp3"
+                download="Fallow-Haze-Heres-To-Never-Looking-Back.mp3">Download Broadcast MP3 (320kbps)</a>
+
+            <div class="metadata-heading">
+                <h3>Track Details</h3>
+                <button class="button button-secondary" id="copy-details" type="button">Copy Details</button>
+            </div>
+            <dl class="metadata-grid" id="track-details">
+                <div class="metadata-item">
+                    <dt>Artist</dt>
+                    <dd>Fallow Haze</dd>
+                </div>
+                <div class="metadata-item">
+                    <dt>Track</dt>
+                    <dd>Here's To Never Looking Back</dd>
+                </div>
+                <div class="metadata-item">
+                    <dt>Release Date</dt>
+                    <dd>27 November 2026</dd>
+                </div>
+                <div class="metadata-item">
+                    <dt>Genre</dt>
+                    <dd>Indie Rock / Guitar Pop / Christmas Rock</dd>
+                </div>
+                <div class="metadata-item">
+                    <dt>Duration</dt>
+                    <dd>3:50</dd>
+                </div>
+                <div class="metadata-item">
+                    <dt>ISRC</dt>
+                    <dd>QTA852620993</dd>
+                </div>
+                <div class="metadata-item">
+                    <dt>Content</dt>
+                    <dd>Clean / Radio Ready</dd>
+                </div>
+                <div class="metadata-item">
+                    <dt>Licensing</dt>
+                    <dd>Independent / Unregistered (Direct Broadcast Clearance Granted)</dd>
+                </div>
+            </dl>
+            <p class="copy-status" id="copy-status" aria-live="polite"></p>
+        </section>
+
+        <section class="content-section" aria-labelledby="video-heading">
+            <span class="section-kicker">Watch</span>
+            <h2 id="video-heading">Official Music Video</h2>
+            <div class="video-frame">
+                <iframe id="official-video" data-src="https://www.youtube.com/embed/HN9v7sdrpzk"
+                    title="Fallow Haze — Here's To Never Looking Back" hidden
+                    loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+                <a class="video-fallback" id="video-fallback" href="https://www.youtube.com/watch?v=HN9v7sdrpzk"
+                    target="_blank" rel="noopener noreferrer">
+                    <span class="play-icon" aria-hidden="true">▶</span>
+                    <span>Watch the official music video on YouTube</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="content-section" aria-labelledby="bio-heading">
+            <span class="section-kicker">About Us</span>
+            <h2 id="bio-heading">Biography</h2>
+            <div class="bio-copy">
+                <h3>Short Bio — For Radio &amp; Playlists</h3>
+                <p>We are a British indie pop-rock duo from Essex, blending gritty guitars, catchy melodies, and 100%
+                    human-made home-studio recordings.</p>
+                <h3>Full Bio</h3>
+                <p>We are Nathan (guitars, drums, vocals) and Julia (bass, vocals), and we write, record, mix, and film
+                    everything ourselves from our home studio in Essex. Taking cues from classic British guitar bands
+                    like The Rolling Stones, The Who, and Tom Petty alongside punchy garage-pop hooks, we focus on raw,
+                    energetic, 100% human-made tracks and DIY green-screen music videos, favouring songs with real
+                    character over big-budget studio polish.</p>
+            </div>
+        </section>
+
+        <section class="content-section" aria-labelledby="photos-heading">
+            <span class="section-kicker">Press Assets</span>
+            <h2 id="photos-heading">Press Photos</h2>
+            <div class="photo-grid">
+                <figure class="photo-card">
+                    <img src="assets/fallow-haze-press-landscape.jpg"
+                        alt="Fallow Haze press photograph in landscape format" loading="lazy">
+                    <figcaption>
+                        <a class="button button-secondary" href="assets/fallow-haze-press-landscape.jpg"
+                            download="Fallow-Haze-Press-Landscape.jpg">Download Landscape Photo (JPG)</a>
+                    </figcaption>
+                </figure>
+                <figure class="photo-card photo-card-square">
+                    <img src="assets/fallow-haze-press-square.jpg"
+                        alt="Fallow Haze promotional press photograph in square format" loading="lazy">
+                    <figcaption>
+                        <a class="button button-secondary" href="assets/fallow-haze-press-square.jpg"
+                            download="Fallow-Haze-Press-Square.jpg">Download Promo Photo (JPG)</a>
+                    </figcaption>
+                </figure>
+            </div>
+            <p class="photo-note">All press photos are cleared for editorial, radio, and playlist use. No text or logos.</p>
+        </section>
+
+        <section class="content-section" aria-labelledby="links-heading">
+            <span class="section-kicker">Keep in Touch</span>
+            <h2 id="links-heading">Links &amp; Press Contact</h2>
+            <div class="link-row">
+                <a class="button button-secondary" href="https://www.youtube.com/@FallowHaze"
+                    target="_blank" rel="noopener noreferrer">YouTube</a>
+                <a class="button button-secondary"
+                    href="https://open.spotify.com/artist/3An9ZN2HIgPM98ZAc3ArTL"
+                    target="_blank" rel="noopener noreferrer">Spotify</a>
+                <a class="button button-secondary" href="https://fallowhaze.com"
+                    target="_blank" rel="noopener noreferrer">Website</a>
+            </div>
+            <p class="contact-copy">For interviews, radio drops, or WAV requests, email
+                <a href="mailto:fallowhaze@gmail.com">fallowhaze@gmail.com</a>.
+            </p>
+        </section>
+    </main>
+
+    <footer class="site-footer page-shell">
+        <p>We write, record, and make our music videos at home in Essex, UK.</p>
+    </footer>
+
+    <script>
+        const copyButton = document.querySelector("#copy-details");
+        const trackDetails = document.querySelector("#track-details");
+        const copyStatus = document.querySelector("#copy-status");
+        const officialVideo = document.querySelector("#official-video");
+        const videoFallback = document.querySelector("#video-fallback");
+
+        if (window.location.protocol !== "file:") {
+            officialVideo.src = officialVideo.dataset.src;
+            officialVideo.hidden = false;
+            videoFallback.hidden = true;
+        }
+
+        copyButton.addEventListener("click", async () => {
+            if (!navigator.clipboard || !navigator.clipboard.writeText) {
+                copyStatus.textContent = "Clipboard access is unavailable in this browser.";
+                return;
+            }
+
+            const details = Array.from(trackDetails.querySelectorAll(".metadata-item"))
+                .map((item) => {
+                    const label = item.querySelector("dt").textContent.trim();
+                    const value = item.querySelector("dd").textContent.trim();
+                    return `${label}: ${value}`;
+                })
+                .join("\n");
+
+            try {
+                await navigator.clipboard.writeText(details);
+                copyStatus.textContent = "Track details copied.";
+            } catch {
+                copyStatus.textContent = "Could not copy details. Please select and copy them manually.";
+            }
+        });
+    </script>
+</body>
+
+</html>
