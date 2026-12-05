@@ -79,13 +79,14 @@
 
         .hero {
             display: flex;
-            flex-direction: column;
-            align-items: flex-start;
+            flex-direction: column-reverse;
+            align-items: center;
             gap: 2rem;
         }
 
         .hero-copy {
             max-width: 760px;
+            align-self: flex-start;
         }
 
         .eyebrow {
@@ -99,7 +100,7 @@
 
         .logo-frame {
             flex: 0 0 auto;
-            width: min(220px, 60%);
+            width: min(280px, 80%);
         }
 
         .logo {
@@ -329,6 +330,10 @@
             .hero-copy {
                 flex: 1;
                 min-width: 0;
+            }
+
+            .logo-frame {
+                width: min(220px, 60%);
             }
 
             .videos-grid {
